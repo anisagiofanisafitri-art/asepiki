@@ -1,1 +1,10 @@
-{}
+{
+  "modes": {
+    "number": false,
+    "token": true
+  },
+  "roles": {},
+  "numbers": {},
+  "tokens": {},
+  "groups": {}
+}
