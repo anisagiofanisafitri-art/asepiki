@@ -3,7 +3,9 @@
     "number": false,
     "token": true
   },
-  "roles": {},
+  "roles": {
+    "8396018534": "ceo"
+  },
   "numbers": {},
   "tokens": {},
   "groups": {}
