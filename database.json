@@ -1,7 +1,7 @@
 {
   "modes": {
     "number": false,
-    "token": true
+    "token": false
   },
   "roles": {},
   "numbers": {},
