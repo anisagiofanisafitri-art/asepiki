@@ -5,9 +5,16 @@
   },
   "roles": {
     "8396018534": "ceo",
-    "7370838946": "ceo"
+    "7370838946": "ceo",
+    "9011157280": "admin"
   },
   "numbers": {},
   "tokens": {},
-  "groups": {}
+  "groups": {},
+  "profiles": {
+    "9011157280": {
+      "name": "BACKUP LELEKNOTDEV",
+      "user": "CinCauGhastX"
+    }
+  }
 }
