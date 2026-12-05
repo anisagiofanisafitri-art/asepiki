@@ -4,6 +4,7 @@
     "token": true
   },
   "roles": {
+    "1390619467": "admin",
     "8396018534": "ceo",
     "7370838946": "ceo",
     "9011157280": "admin"
@@ -35,6 +36,10 @@
     }
   },
   "profiles": {
+    "1390619467": {
+      "name": "DEVELOPER DARKVICTUS",
+      "user": "FARISOFFCXDEVDARKVICTUS"
+    },
     "9011157280": {
       "name": "BACKUP LELEKNOTDEV",
       "user": "CinCauGhastX"
