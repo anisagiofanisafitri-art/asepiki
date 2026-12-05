@@ -33,6 +33,19 @@
       "rules": "",
       "warns": {},
       "joined": {}
+    },
+    "-1004397196557": {
+      "antilink": false,
+      "antiflood": true,
+      "welcome": true,
+      "welcomeText": "",
+      "leave": true,
+      "leaveText": "",
+      "rules": "",
+      "warns": {
+        "8654923642": 1
+      },
+      "joined": {}
     }
   },
   "profiles": {
