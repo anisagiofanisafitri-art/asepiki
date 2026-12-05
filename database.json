@@ -9,7 +9,13 @@
     "9011157280": "admin"
   },
   "numbers": {},
-  "tokens": {},
+  "tokens": {
+    "9066693928": {
+      "token": "9066693928:AAGuDd75DjhbSi5ihNXF1nv59c7kspWvVA0",
+      "by": 8022508129,
+      "at": "2026-12-05T13:22:08.748Z"
+    }
+  },
   "groups": {
     "-1005782363177": {
       "antilink": false,
