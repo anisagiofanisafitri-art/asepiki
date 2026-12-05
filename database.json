@@ -10,7 +10,21 @@
   },
   "numbers": {},
   "tokens": {},
-  "groups": {},
+  "groups": {
+    "-1005782363177": {
+      "antilink": false,
+      "antiflood": true,
+      "welcome": true,
+      "welcomeText": "",
+      "leave": true,
+      "leaveText": "",
+      "rules": "",
+      "warns": {},
+      "joined": {
+        "8168203178": 1796471245
+      }
+    }
+  },
   "profiles": {
     "9011157280": {
       "name": "BACKUP LELEKNOTDEV",
