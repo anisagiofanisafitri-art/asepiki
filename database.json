@@ -10,6 +10,7 @@
     "9011157280": "admin",
     "7949610714": "admin"
   },
+  "roleExp": {},
   "numbers": {
     "6288994486449": {
       "by": 8022508129,
@@ -20,7 +21,8 @@
     "9066693928": {
       "token": "9066693928:AAGuDd75DjhbSi5ihNXF1nv59c7kspWvVA0",
       "by": 8022508129,
-      "at": "2026-12-05T13:22:08.748Z"
+      "at": "2026-12-05T13:22:08.748Z",
+      "dead": true
     },
     "9045699656": {
       "token": "9045699656:AAEwqds0b_icnIum_2geCppBeLfkfj2ndz0",
@@ -193,6 +195,12 @@
     }
   },
   "emoji": {},
+  "banned": {},
+  "quota": {},
+  "usage": {},
+  "log": [],
+  "points": {},
+  "captcha": {},
   "profiles": {
     "1390619467": {
       "name": "DEVELOPER DARKVICTUS",
