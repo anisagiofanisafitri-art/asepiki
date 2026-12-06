@@ -66,6 +66,21 @@
           "by": 8022508129,
           "name": "𝙳`𝙽𝟷𝙺𝙰 Xcovz #4Tos"
         }
+      },
+      "cd": {
+        "state": "wait",
+        "closeAt": 1796572800000,
+        "openAt": 1796594400000,
+        "daily": false,
+        "closeClock": 1380,
+        "openClock": 300,
+        "durMs": null,
+        "by": 8022508129,
+        "byName": "𝘢𝘴𝘦𝘱 𝘹𝘺𝘻",
+        "reason": "",
+        "createdAt": 1796561252700,
+        "closedAt": null,
+        "saved": null
       }
     }
   },
