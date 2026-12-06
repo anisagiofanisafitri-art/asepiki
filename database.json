@@ -18,12 +18,6 @@
     }
   },
   "tokens": {
-    "9066693928": {
-      "token": "9066693928:AAGuDd75DjhbSi5ihNXF1nv59c7kspWvVA0",
-      "by": 8022508129,
-      "at": "2026-12-05T13:22:08.748Z",
-      "dead": true
-    },
     "9045699656": {
       "token": "9045699656:AAEwqds0b_icnIum_2geCppBeLfkfj2ndz0",
       "by": 8396018534,
@@ -198,7 +192,14 @@
   "banned": {},
   "quota": {},
   "usage": {},
-  "log": [],
+  "log": [
+    {
+      "t": 1796519980338,
+      "by": "8022508129",
+      "act": "hapus token",
+      "d": "9066693928"
+    }
+  ],
   "points": {},
   "captcha": {},
   "profiles": {
