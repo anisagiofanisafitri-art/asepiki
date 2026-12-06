@@ -86,6 +86,12 @@
         "createdAt": 1796561252700,
         "closedAt": null,
         "saved": null
+      },
+      "ownerLock": {
+        "8181336230": {
+          "kind": "mute v2",
+          "at": 1796561702873
+        }
       }
     }
   },
