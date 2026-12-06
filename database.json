@@ -1,7 +1,7 @@
 {
   "modes": {
     "number": true,
-    "token": true
+    "token": false
   },
   "roles": {
     "1390619467": "admin",
