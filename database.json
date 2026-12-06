@@ -7,7 +7,6 @@
     "1390619467": "admin",
     "8396018534": "ceo",
     "7370838946": "ceo",
-    "9011157280": "admin",
     "7949610714": "admin"
   },
   "roleExp": {},
@@ -214,6 +213,12 @@
       "by": "8022508129",
       "act": "tambah token",
       "d": "7580047611"
+    },
+    {
+      "t": 1796520933972,
+      "by": "8022508129",
+      "act": "cabut role",
+      "d": "9011157280"
     }
   ],
   "points": {},
@@ -222,10 +227,6 @@
     "1390619467": {
       "name": "DEVELOPER DARKVICTUS",
       "user": "FARISOFFCXDEVDARKVICTUS"
-    },
-    "9011157280": {
-      "name": "BACKUP LELEKNOTDEV",
-      "user": "CinCauGhastX"
     },
     "7949610714": {
       "name": "𝙳`𝙽𝟷𝙺𝙰 Xcovz #4Tos",
