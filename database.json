@@ -67,39 +67,7 @@
           "name": "𝙳`𝙽𝟷𝙺𝙰 Xcovz #4Tos"
         }
       },
-      "cd": {
-        "state": "closed",
-        "closeAt": 1796572800000,
-        "openAt": 1796594400000,
-        "daily": false,
-        "closeClock": 1380,
-        "openClock": 300,
-        "durMs": null,
-        "by": 8022508129,
-        "byName": "𝘢𝘴𝘦𝘱 𝘹𝘺𝘻",
-        "reason": "",
-        "createdAt": 1796561252700,
-        "closedAt": 1796572805771,
-        "saved": {
-          "can_send_messages": true,
-          "can_send_media_messages": true,
-          "can_send_audios": true,
-          "can_send_documents": true,
-          "can_send_photos": true,
-          "can_send_videos": true,
-          "can_send_video_notes": true,
-          "can_send_voice_notes": true,
-          "can_send_polls": true,
-          "can_send_other_messages": true,
-          "can_add_web_page_previews": true,
-          "can_react_to_messages": true,
-          "can_edit_tag": false,
-          "can_change_info": false,
-          "can_invite_users": true,
-          "can_pin_messages": false,
-          "can_manage_topics": true
-        }
-      },
+      "cd": null,
       "ownerLock": {}
     }
   },
