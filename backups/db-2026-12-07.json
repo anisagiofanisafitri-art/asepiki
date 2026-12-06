@@ -1,0 +1,374 @@
+{
+  "modes": {
+    "number": true,
+    "token": true
+  },
+  "roles": {
+    "1390619467": "admin",
+    "8396018534": "owner",
+    "7370838946": "ceo",
+    "7949610714": "admin",
+    "9011157280": "ceo"
+  },
+  "roleExp": {},
+  "numbers": {
+    "6288994486449": {
+      "by": 8022508129,
+      "at": "2026-12-05T15:28:35.579Z"
+    }
+  },
+  "tokens": {
+    "7580047611": {
+      "by": 8022508129,
+      "at": "2026-12-06T01:24:57.552Z"
+    },
+    "8627926043": {
+      "by": 8396018534,
+      "at": "2026-12-06T08:52:40.245Z"
+    }
+  },
+  "groups": {
+    "-1005782363177": {
+      "antilink": false,
+      "antiflood": true,
+      "welcome": true,
+      "welcomeText": "",
+      "leave": true,
+      "leaveText": "",
+      "rules": "",
+      "warns": {},
+      "joined": {}
+    },
+    "-1004397196557": {
+      "antilink": false,
+      "antiflood": true,
+      "welcome": true,
+      "welcomeText": "",
+      "leave": true,
+      "leaveText": "",
+      "rules": "",
+      "warns": {
+        "8654923642": 1,
+        "8212483951": 1
+      },
+      "joined": {
+        "1934970564": 1796521874,
+        "8266456661": 1796480297,
+        "8120722061": 1796529247,
+        "6981698560": 1796543994,
+        "8324224204": 1796544847,
+        "7626149151": 1796559085,
+        "9174818127": 1796560052
+      },
+      "muted": {
+        "7949610714": {
+          "at": 1796499631,
+          "by": 8022508129,
+          "name": "𝙳`𝙽𝟷𝙺𝙰 Xcovz #4Tos"
+        }
+      },
+      "cd": {
+        "state": "closed",
+        "closeAt": 1796572800000,
+        "openAt": 1796594400000,
+        "daily": false,
+        "closeClock": 1380,
+        "openClock": 300,
+        "durMs": null,
+        "by": 8022508129,
+        "byName": "𝘢𝘴𝘦𝘱 𝘹𝘺𝘻",
+        "reason": "",
+        "createdAt": 1796561252700,
+        "closedAt": 1796572805771,
+        "saved": {
+          "can_send_messages": true,
+          "can_send_media_messages": true,
+          "can_send_audios": true,
+          "can_send_documents": true,
+          "can_send_photos": true,
+          "can_send_videos": true,
+          "can_send_video_notes": true,
+          "can_send_voice_notes": true,
+          "can_send_polls": true,
+          "can_send_other_messages": true,
+          "can_add_web_page_previews": true,
+          "can_react_to_messages": true,
+          "can_edit_tag": false,
+          "can_change_info": false,
+          "can_invite_users": true,
+          "can_pin_messages": false,
+          "can_manage_topics": true
+        }
+      },
+      "ownerLock": {}
+    }
+  },
+  "filters": {
+    "-1004397196557": {
+      "support project": {
+        "type": "text",
+        "text": "@yayayataqqq Asep King ✅\n@RazaModsGantengBett Raza Jembod ✅\n@FARISOFFCXDEVDARKVICTUS Faris Coli ✅\n@CinCauGhastX Lelek Ikan ✅\n@Adiitofficial Adit Jawa ✅",
+        "entities": [
+          {
+            "offset": 0,
+            "length": 151,
+            "type": "blockquote"
+          },
+          {
+            "offset": 0,
+            "length": 12,
+            "type": "mention"
+          },
+          {
+            "offset": 13,
+            "length": 9,
+            "type": "bold"
+          },
+          {
+            "offset": 13,
+            "length": 9,
+            "type": "underline"
+          },
+          {
+            "offset": 23,
+            "length": 1,
+            "type": "custom_emoji",
+            "custom_emoji_id": "6098160378368235844"
+          },
+          {
+            "offset": 25,
+            "length": 20,
+            "type": "mention"
+          },
+          {
+            "offset": 46,
+            "length": 11,
+            "type": "bold"
+          },
+          {
+            "offset": 46,
+            "length": 11,
+            "type": "underline"
+          },
+          {
+            "offset": 58,
+            "length": 1,
+            "type": "custom_emoji",
+            "custom_emoji_id": "6098160378368235844"
+          },
+          {
+            "offset": 60,
+            "length": 24,
+            "type": "mention"
+          },
+          {
+            "offset": 85,
+            "length": 10,
+            "type": "bold"
+          },
+          {
+            "offset": 85,
+            "length": 10,
+            "type": "underline"
+          },
+          {
+            "offset": 96,
+            "length": 1,
+            "type": "custom_emoji",
+            "custom_emoji_id": "6098160378368235844"
+          },
+          {
+            "offset": 98,
+            "length": 13,
+            "type": "mention"
+          },
+          {
+            "offset": 112,
+            "length": 10,
+            "type": "bold"
+          },
+          {
+            "offset": 112,
+            "length": 10,
+            "type": "underline"
+          },
+          {
+            "offset": 123,
+            "length": 1,
+            "type": "custom_emoji",
+            "custom_emoji_id": "6098160378368235844"
+          },
+          {
+            "offset": 125,
+            "length": 14,
+            "type": "mention"
+          },
+          {
+            "offset": 140,
+            "length": 9,
+            "type": "bold"
+          },
+          {
+            "offset": 140,
+            "length": 9,
+            "type": "underline"
+          },
+          {
+            "offset": 150,
+            "length": 1,
+            "type": "custom_emoji",
+            "custom_emoji_id": "6098160378368235844"
+          }
+        ],
+        "by": 8022508129,
+        "at": 1796483981
+      },
+      "alan": {
+        "type": "photo",
+        "file": "AgACAgUAAyEFAAMBBhflDQACBedrFEHmKrzy555TWpgbJ9FKUxWbLAACEhJrG1_giFbWWTf6Pal7XAEAAwIAA3kAAz0E",
+        "by": 7949610714,
+        "at": 1796489716
+      }
+    }
+  },
+  "emoji": {},
+  "banned": {
+    "8168203178": {
+      "at": 1796567271399,
+      "by": 8022508129,
+      "why": "",
+      "in": {
+        "-1005782363177": 1796567798269
+      }
+    }
+  },
+  "quota": {},
+  "usage": {
+    "8022508129": {
+      "day": "2026-12-06",
+      "n": 4
+    },
+    "8396018534": {
+      "day": "2026-12-06",
+      "n": 1
+    }
+  },
+  "log": [
+    {
+      "t": 1796519980338,
+      "by": "8022508129",
+      "act": "hapus token",
+      "d": "9066693928"
+    },
+    {
+      "t": 1796519999986,
+      "by": "8022508129",
+      "act": "hapus token",
+      "d": "9045699656"
+    },
+    {
+      "t": 1796520297552,
+      "by": "8022508129",
+      "act": "tambah token",
+      "d": "7580047611"
+    },
+    {
+      "t": 1796520933972,
+      "by": "8022508129",
+      "act": "cabut role",
+      "d": "9011157280"
+    },
+    {
+      "t": 1796520941278,
+      "by": "8022508129",
+      "act": "beri role",
+      "d": "9011157280 ceo"
+    },
+    {
+      "t": 1796547160245,
+      "by": "8396018534",
+      "act": "tambah token",
+      "d": "8627926043"
+    },
+    {
+      "t": 1796555399694,
+      "by": "8022508129",
+      "act": "tambah nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796555466991,
+      "by": "8022508129",
+      "act": "hapus nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796555719767,
+      "by": "8022508129",
+      "act": "tambah nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796555760486,
+      "by": "8022508129",
+      "act": "hapus nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796557427164,
+      "by": "8022508129",
+      "act": "tambah nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796560001296,
+      "by": "8022508129",
+      "act": "hapus nomor",
+      "d": "62881036109288"
+    },
+    {
+      "t": 1796561162096,
+      "by": "8022508129",
+      "act": "beri role",
+      "d": "8396018534 owner"
+    },
+    {
+      "t": 1796567271400,
+      "by": "8022508129",
+      "act": "blacklist",
+      "d": "8168203178"
+    },
+    {
+      "t": 1796567636083,
+      "by": "bot",
+      "act": "blacklist-ban",
+      "d": "8168203178@-1005782363177"
+    },
+    {
+      "t": 1796567798269,
+      "by": "bot",
+      "act": "blacklist-ban",
+      "d": "8168203178@-1005782363177"
+    }
+  ],
+  "points": {},
+  "captcha": {},
+  "profiles": {
+    "1390619467": {
+      "name": "DEVELOPER DARKVICTUS",
+      "user": "FARISOFFCXDEVDARKVICTUS"
+    },
+    "7949610714": {
+      "name": "𝙳`𝙽𝟷𝙺𝙰 Xcovz #4Tos",
+      "user": "X5vXz"
+    },
+    "9011157280": {
+      "name": "BACKUP LELEKNOTDEV",
+      "user": "CinCauGhastX"
+    },
+    "8396018534": {
+      "name": "</> ◡̈⃝︎𝐇͠𝐚𝐦̋͢𝐳𝐎𝐟𝐟𝐢͠𝐜𝐢̋͢𝐚𝐥",
+      "user": "maklocill"
+    }
+  }
+}
