@@ -76,7 +76,12 @@
         }
       },
       "cd": null,
-      "ownerLock": {}
+      "ownerLock": {
+        "9011157280": {
+          "kind": "mute v2",
+          "at": 1796697394240
+        }
+      }
     }
   },
   "filters": {
