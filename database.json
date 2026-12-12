@@ -376,7 +376,9 @@
   ],
   "points": {},
   "captcha": {},
-  "settings": {},
+  "settings": {
+    "kindChosen": true
+  },
   "profiles": {
     "1390619467": {
       "name": "DEVELOPER DARKVICTUS",
