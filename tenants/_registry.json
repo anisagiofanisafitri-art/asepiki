@@ -11,7 +11,9 @@
       "name": "Exoflood store DB",
       "by": "6358420350",
       "at": "2026-12-13T04:42:34.536Z",
-      "status": "pending"
+      "status": "rejected",
+      "decidedAt": "2026-12-13T07:36:53.967Z",
+      "decidedBy": "8022508129"
     }
   }
 }
