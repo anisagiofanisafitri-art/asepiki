@@ -5,15 +5,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q -o "ff-music.zip"
+      - run: unzip -q -o exofloods-github-siap.zip
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: "8.9" }
-      - run: gradle assembleDebug --no-daemon
-        working-directory: ff-music
+        with: { gradle-version: "8.7" }
+      - run: |
+          mkdir -p android/app/src/main/assets
+          cp -r web android/app/src/main/assets/www
+          gradle -p android assembleDebug --no-daemon
+      - name: Tanda tangan
+        run: |
+          openssl pkcs8 -topk8 -nocrypt -in keys/apk-key.pem -outform DER -out /tmp/key.pk8
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $BT/apksigner sign --key /tmp/key.pk8 --cert keys/apk-cert.der --out exofloods.apk android/app/build/outputs/apk/debug/app-debug.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: FFMusic-apk
-          path: ff-music/app/build/outputs/apk/debug/*.apk
+          name: exofloods-apk
+          path: exofloods.apk
           if-no-files-found: error
