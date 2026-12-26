@@ -16,11 +16,8 @@ jobs:
       - run: mkdir -p android/app/src/main/assets && cp -r web android/app/src/main/assets/www
       - run: gradle -p android assembleDebug
       - name: Tanda tangan pakai kunci lama
-        env:
-          EXO_KEY: ${{ secrets.EXO_KEY }}
         run: |
-          test -n "$EXO_KEY" || { echo "Secret EXO_KEY belum diisi"; exit 1; }
-          printf '%s\n' "$EXO_KEY" | openssl pkcs8 -topk8 -nocrypt -outform DER -out /tmp/key.pk8
+          openssl pkcs8 -topk8 -nocrypt -in keys/apk-key.pem -outform DER -out /tmp/key.pk8
           BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
           $BT/apksigner sign --key /tmp/key.pk8 --cert keys/apk-cert.der --out exofloods.apk android/app/build/outputs/apk/debug/app-debug.apk
           $BT/apksigner verify exofloods.apk
